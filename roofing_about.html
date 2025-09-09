@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header Section</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <!-- Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<!-- Animations -->
+<style>
+@keyframes fade-up {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fade-up 1s ease-out forwards;
+}
+.delay-200 {
+  animation-delay: 0.2s;
+}
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+</style>
+
+</head>
+
+<body>
+<!-- Responsive Header (XL breakpoint) -->
+<header class="text-gray-200 bg-blue-950 body-font">
+  <!-- Contact Bar -->
+<div class="bg-yellow-700 flex flex-col sm:flex-row items-center justify-start px-4 lg:px-10 py-2 text-sm lg:text-base text-white space-y-2 sm:space-y-0 sm:space-x-8">
+  
+  <!-- Email -->
+  <a class="flex items-center" href="mailto:help@lorem.com">
+    <svg class="h-4 w-4 mr-2" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M2.01 6.03 12 13l9.99-6.97A2.004 2.004 0 0 0 20 4H4c-.74 0-1.38.4-1.73 1.03z"/>
+      <path d="M22 8.5 12 15 2 8.5V18c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V8.5z"/>
+    </svg>
+    help@lorem.com
+  </a>
+
+  <!-- Phone -->
+  <a class="flex items-center" href="tel:+15555555">
+    <svg class="h-4 w-4 mr-2" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M6.62 10.79a15.534 15.534 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.07 21 3 13.93 3 5c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.11.35.03.74-.24 1.01l-2.2 2.2z"/>
+    </svg>
+    +(555)-5555
+  </a>
+
+</div>
+<!-- Contact Bar -->
+
+
+  <!-- Navbar -->
+  <div class="container mx-auto flex justify-between items-center px-6 py-2">
+    <!-- Logo -->
+    <a href="#" class="flex items-center font-bold text-xl text-white">
+      <img src="images/logo3.png" alt="Logo" class="h-20 w-35 mr-2">
+      
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden xl:flex space-x-8 font-medium">
+      <a href="#" class="hover:text-white hover:underline underline-offset-4">Home</a>
+      <a href="#" class="hover:text-white hover:underline underline-offset-4">Our Service</a>
+      <a href="#" class="hover:text-white hover:underline underline-offset-4">About</a>
+      <a href="#" class="hover:text-white hover:underline underline-offset-4">Contact</a>
+    </nav>
+
+    <!-- Button -->
+    <div class="hidden xl:block">
+      <button class="bg-yellow-600 text-gray-900 px-4 py-2 rounded hover:bg-yellow-700 flex items-center">
+        Get Started
+        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Hamburger (visible below xl) -->
+    <label for="menu-toggle" class="xl:hidden cursor-pointer text-3xl text-yellow-700">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+  </div>
+
+  <!-- Mobile Menu -->
+  <input type="checkbox" id="menu-toggle" class="hidden peer">
+  <div class="fixed top-0 right-0 w-[70%] h-full bg-black text-white flex flex-col p-6 transform translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-50">
+    <!-- Close Button -->
+    <label for="menu-toggle" class="self-end text-3xl text-blue-900 cursor-pointer">
+      <i class="fa-solid fa-xmark"></i>
+    </label>
+    
+    <!-- Mobile Nav -->
+    <nav class="flex flex-col space-y-4 font-medium mt-6">
+      <a href="#" class="hover:underline">Home</a>
+      <a href="#" class="hover:underline">Our Service</a>
+      <a href="#" class="hover:underline">About</a>
+      <a href="#" class="hover:underline">Contact</a>
+    </nav>
+
+    <!-- Mobile Button -->
+    <button class="mt-6 bg-yellow-700 text-gray-900 px-4 py-2 rounded hover:bg-yellow-800 flex items-center">
+      Get Started
+      <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+<!-- Hero Section for Quad Cities Roofing Experts -->
+<section class="relative h-[70vh] flex items-center bg-center bg-cover" style="background-image: url('/images/roofing.jpg');">
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/90"></div>
+
+    <!-- Hero Content -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+  
+  <!-- Headline -->
+  <h1 class="text-6xl sm:text-5xl md:text-9xl font-extrabold text-white mb-8 tracking-wider">
+    ABOUT<span class="text-yellow-700"> US</span>
+  </h1>
+  
+  
+  
+  <!-- Call-to-Action Button -->
+  <a href="tel:+919876543210" class="inline-flex items-center bg-transparent hover:bg-yellow-700 text-white border-white border-2 font-bold py-3 px-6 rounded-lg transition">
+    <!-- Phone Icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.94 1.515l.66 2.641a2 2 0 01-.45 1.707L9.12 10.88a16.06 16.06 0 006.001 6.001l2.017-1.313a2 2 0 011.707-.45l2.641.66A2 2 0 0121 18.72V22a2 2 0 01-2 2c-9.941 0-18-8.059-18-18a2 2 0 012-2z" />
+    </svg>
+    Call Us
+  </a>
+
+</div>
+
+    
+  </div>
+</section>
+
+<section class="bg-blue-50 py-16 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+    
+    <!-- Left Text Column -->
+    <div class="text-left">
+      <h1 class="text-6xl font-extrabold text-blue-950 mb-4 tracking-wide">
+        Your Quad Cities Residential & Commercial Roofing Partner
+      </h1>
+      <p class="text-gray-900 mb-6 text-xl">
+        <span class="text-yellow-600 hover:text-yellow-700 "><a href="roofing_web.html">Quad Cities Roofing Experts</a></span>  is a fully licensed and state-certified roofing company proudly
+        serving homeowners and businesses across Quad Cities. With extensive experience in both
+        residential and commercial projects, our team has the knowledge and skills to handle all types of
+        roofing services, including inspections, repairs, and replacements. We are committed to safety
+        and reliability, carrying full liability insurance and worker’s compensation coverage to protect
+        our clients, their properties, and our employees.
+      </p>
+      <div class="flex flex-wrap gap-8">
+        
+        <!-- Licensed -->
+        <div class="flex flex-col items-center text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" 
+               fill="none" viewBox="0 0 24 24" stroke="currentColor" 
+               class="w-10 h-10 text-yellow-700 mb-2">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="text-gray-800 font-semibold">Licensed</span>
+        </div>
+
+        <!-- Insured -->
+        <div class="flex flex-col items-center text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" 
+               fill="none" viewBox="0 0 24 24" stroke="currentColor" 
+               class="w-10 h-10 text-yellow-700 mb-2">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M12 6l7 4v5a9 9 0 11-14 0v-5l7-4z" />
+          </svg>
+          <span class="text-gray-800 font-semibold">Insured</span>
+        </div>
+
+        <!-- Experienced -->
+        <div class="flex flex-col items-center text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" 
+               fill="none" viewBox="0 0 24 24" stroke="currentColor" 
+               class="w-10 h-10 text-yellow-700 mb-2">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3zm0 4c-3.866 0-7 1.79-7 4v3h14v-3c0-2.21-3.134-4-7-4z" />
+          </svg>
+          <span class="text-gray-800 font-semibold">Experienced</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Right Image Column -->
+    <div class="relative border-t-4 border-r-4 border-yellow-700">
+      <img 
+        src="/images/roofing.jpg" 
+        alt="Roofing Experts" 
+        class=" w-full h-full object-cover shadow-lg">
+    </div>
+
+  </div>
+</section>
+<!-- Section 1: Comprehensive Roofing Services -->
+<section class="bg-blue-950 text-white py-16 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h1 class="text-6xl font-extrabold text-white mb-6 text-center">
+      Comprehensive Roofing Services
+    </h1>
+    <p class="text-gray-100 text-xl mb-12 max-w-3xl mx-auto text-center">
+      Our dedicated team is trained to assess roofing conditions, carry out skilled repairs, and install
+      durable new roofing systems with precision. We understand that unexpected roofing issues can
+      arise at any time, which is why we provide flexible financing options tailored to fit different
+      budgets. To give our clients peace of mind, we also offer free, no-obligation quotes—ensuring
+      complete transparency and no hidden costs throughout the process.
+    </p>
+
+    <!-- Icon Features -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto text-yellow-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6h5V9l-8-6-8 6v8h5z" />
+        </svg>
+        <p class="font-semibold">Roof Inspections</p>
+      </div>
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto text-yellow-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536M9 13h6l3 8H6l3-8z" />
+        </svg>
+        <p class="font-semibold">Skilled Repairs</p>
+      </div>
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto text-yellow-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+        </svg>
+        <p class="font-semibold">Durable Installations</p>
+      </div>
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto text-yellow-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.343-3 3 0 2.5 3 5 3 5s3-2.5 3-5c0-1.657-1.343-3-3-3z" />
+        </svg>
+        <p class="font-semibold">Free Quotes</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Section 2: Commitment to Quality and Customer Care -->
+<section class="py-16 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 overflow-hidden shadow-xl">
+
+    <!-- Left Side: Callout with Gradient -->
+    <div class="flex items-center justify-center bg-gradient-to-r from-blue-900 to-yellow-500 text-white p-12">
+      <h1 class="text-5xl md:text-6xl font-extrabold leading-snug text-center">
+         Building Trust,<br> One Roof at a Time.
+      </h1>
+    </div>
+
+    <!-- Right Side: Text Content -->
+    <div class="bg-gray-50 p-12 flex flex-col justify-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-blue-900 mb-6">
+        Commitment to Quality and Customer Care
+      </h1>
+      <p class="text-gray-700 text-lg leading-relaxed">
+        At <span class="text-yellow-600 hover:text-yellow-700">
+          <a href="roofing_web.html">Quad Cities Roofing</a>
+        </span>, we take pride in delivering exceptional results backed by outstanding
+        customer service. Our craftsmanship is reflected not only in the strength and beauty of our
+        completed roofs but also in the care we take to maintain clean, safe job sites.
+      </p>
+      <p class="text-gray-700 text-lg leading-relaxed mt-4">
+        Every project we complete demonstrates our dedication to professionalism, quality, and 
+        long-lasting roofing solutions designed to protect and enhance your property.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="relative bg-blue-950 text-white body-font overflow-hidden">
+  <!-- Decorative Background Shapes -->
+  <div class="absolute -top-20 -left-20 w-72 h-72 bg-yellow-600/20 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-20 -right-20 w-80 h-80 bg-blue-700/30 rounded-full blur-3xl"></div>
+
+  <div class="container mx-auto flex px-5 py-24 items-center justify-center flex-col relative z-10">
+    <div class="text-center lg:w-2/3 w-full bg-blue-900/40 border border-yellow-600 rounded-3xl shadow-2xl p-12 backdrop-blur-md">
+
+      <!-- Creative Heading -->
+      <h1 class="sm:text-5xl text-4xl mb-8 font-extrabold tracking-tight leading-tight">
+       The <span class="bg-gradient-to-r from-yellow-400 to-yellow-600 bg-clip-text text-transparent">Quad Cities Roofing Specialists</span> You Can Trust
+
+      </h1>
+
+      
+
+      <!-- Buttons -->
+      <div class="flex flex-wrap justify-center gap-6">
+        
+        <!-- Get a Free Quote Button -->
+        <a href="contact.html" class="inline-flex items-center bg-yellow-600 text-blue-950 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-700 hover:shadow-yellow-500/50 hover:scale-105 transition transform duration-300">
+          <!-- Clipboard Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6M5 6h14v14H5V6z M7 6V4h10v2" />
+          </svg>
+          Get a Free Quote
+        </a>
+
+        <!-- Call Now Button -->
+        <a href="tel:+11234567890" class="inline-flex items-center bg-white text-blue-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 hover:shadow-blue-400/50 hover:scale-105 transition transform duration-300">
+          <!-- Phone Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mr-2 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.684l1.12 3.364a1 1 0 01-.27 1.06l-1.7 1.7a16.015 16.015 0 006.586 6.586l1.7-1.7a1 1 0 011.06-.27l3.364 1.12A1 1 0 0121 18.72V21a2 2 0 01-2 2h-1C9.163 23 1 14.837 1 5V4a1 1 0 011-1h1z" />
+          </svg>
+          Call Now
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End CTA -->
+
+<!-- Section: Commitment to Quality and Customer Care (Geometric / Abstract Shapes) -->
+<section class="bg-gray-50 py-16 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 rounded-2xl overflow-hidden shadow-xl">
+
+    <!-- Left: Text Content -->
+    <div class="p-12 flex flex-col justify-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-blue-900 mb-6">
+        Commitment to Quality and Customer Care
+      </h1>
+
+      <p class="text-gray-700 text-lg leading-relaxed">
+        At <span class="text-yellow-600 hover:text-yellow-700">
+          <a href="roofing_web.html">Quad Cities Roofing</a>
+        </span>, we take pride in delivering exceptional results backed by outstanding
+        customer service. Our craftsmanship is reflected not only in the strength and beauty of our
+        completed roofs but also in the care we take to maintain clean, safe job sites.
+      </p>
+
+      <p class="text-gray-700 text-lg leading-relaxed mt-4">
+        Every project demonstrates our dedication to professionalism, quality, and long-lasting roofing
+        solutions designed to protect and enhance your property.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#get-quote" class="inline-flex items-center gap-3 px-6 py-3 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full font-semibold shadow">
+          Get a Free Quote
+        </a>
+        <a href="#services" class="inline-flex items-center gap-3 px-6 py-3 border border-gray-200 rounded-full text-gray-700 hover:text-blue-900">
+          Our Services
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Geometric / Abstract Shapes -->
+    <div class="relative bg-white flex items-center justify-center p-8">
+      <!-- Decorative overlapping circles (SVG) -->
+      <svg class="w-full h-full absolute inset-0" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- subtle background wave -->
+        <path d="M0,420 C160,360 320,520 480,480 C640,440 800,520 800,520 L800,600 L0,600 Z" fill="#f8fafc" />
+        <!-- large soft circle -->
+        <circle cx="600" cy="150" r="240" fill="#0f172a" fill-opacity="0.06">
+          <animate attributeName="r" values="240;250;240" dur="8s" repeatCount="indefinite" />
+        </circle>
+        <!-- medium circle -->
+        <circle cx="420" cy="220" r="140" fill="#f59e0b" fill-opacity="0.12">
+          <animate attributeName="cx" values="420;430;420" dur="7s" repeatCount="indefinite" />
+        </circle>
+        <!-- small circle -->
+        <circle cx="220" cy="120" r="80" fill="#0369a1" fill-opacity="0.12">
+          <animate attributeName="cy" values="120;130;120" dur="6s" repeatCount="indefinite" />
+        </circle>
+        <!-- diagonal stripes (soft) -->
+        <g transform="rotate(-20 400 300)" opacity="0.04" fill="#000000">
+          <rect x="-200" y="50" width="1600" height="40"/>
+          <rect x="-200" y="150" width="1600" height="40"/>
+          <rect x="-200" y="250" width="1600" height="40"/>
+        </g>
+      </svg>
+
+      <!-- Foreground content card (on top of shapes) -->
+      <div class="relative z-10 max-w-sm w-full bg-white/80 backdrop-blur-md border border-gray-100 rounded-2xl p-6 shadow-lg">
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0 w-12 h-12 rounded-full bg-yellow-500/20 flex items-center justify-center text-yellow-600 font-bold">✓</div>
+          <div>
+            <h3 class="text-lg font-semibold text-blue-900">Certified Craftsmanship</h3>
+            <p class="text-sm text-gray-600 mt-1">Experienced teams, quality materials, and strict safety standards.</p>
+            <div class="mt-3 flex items-center gap-3">
+              <span class="text-sm text-gray-500">⭐ ⭐ ⭐ ⭐ ⭐</span>
+              <span class="text-sm text-gray-500">4.9/5 Customer Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- small badges -->
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="text-xs px-3 py-1 bg-blue-50 text-blue-700 rounded-full border border-blue-100">Free Estimates</span>
+          <span class="text-xs px-3 py-1 bg-green-50 text-green-700 rounded-full border border-green-100">Warranty</span>
+          <span class="text-xs px-3 py-1 bg-gray-50 text-gray-700 rounded-full border border-gray-100">Licensed & Insured</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Process Timeline Section (Tailwind) -->
+<section class="bg-gray-50 py-16 px-6">
+  <div class="max-w-7xl mx-auto">
+    <!-- Header -->
+    <div class="text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-blue-900">
+        Our Process — Clear, Trusted, Quality-Driven
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        From first consultation to long-term care — here’s how we make roofing simple and reliable.
+      </p>
+    </div>
+
+    <!-- Timeline container -->
+    <div class="relative mt-12">
+      <!-- Horizontal connector line (desktop) -->
+      <div class="hidden md:block absolute left-8 right-8 top-20 h-1 bg-gradient-to-r from-blue-500 to-yellow-400 opacity-20 rounded"></div>
+      <!-- Vertical connector line (mobile) -->
+      <div class="md:hidden absolute left-10 top-28 bottom-8 w-px bg-gradient-to-b from-blue-500 to-yellow-400 opacity-20"></div>
+
+      <!-- Steps (semantic list) -->
+      <ol class="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <!-- Step 1 -->
+        <li class="flex items-start md:items-center md:flex-col">
+          <!-- bubble & number -->
+          <div class="relative flex items-center">
+            <div class="flex items-center justify-center w-14 h-14 md:w-16 md:h-16 rounded-full bg-white border-4 border-yellow-500 shadow z-10">
+              <span class="text-yellow-600 font-extrabold text-lg">1</span>
+            </div>
+            <!-- mobile label next to bubble -->
+            <div class="md:hidden ml-4">
+              <div class="text-sm font-semibold text-blue-900">Consultation</div>
+            </div>
+          </div>
+
+          <!-- content -->
+          <div class="mt-4 md:mt-6 md:text-center md:px-4">
+            <h3 class="text-lg font-semibold text-blue-900">Consultation</h3>
+            <p class="text-gray-600 mt-2 text-sm">
+              On-site or virtual inspection to understand your needs, roof condition and timeline.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 2 -->
+        <li class="flex items-start md:items-center md:flex-col">
+          <div class="relative flex items-center">
+            <div class="flex items-center justify-center w-14 h-14 md:w-16 md:h-16 rounded-full bg-white border-4 border-yellow-500 shadow z-10">
+              <span class="text-yellow-600 font-extrabold text-lg">2</span>
+            </div>
+            <div class="md:hidden ml-4">
+              <div class="text-sm font-semibold text-blue-900">Transparent Quote</div>
+            </div>
+          </div>
+
+          <div class="mt-4 md:mt-6 md:text-center md:px-4">
+            <h3 class="text-lg font-semibold text-blue-900">Transparent Quote</h3>
+            <p class="text-gray-600 mt-2 text-sm">
+              Clear, itemized estimate with options — no hidden fees so you can decide confidently.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 3 -->
+        <li class="flex items-start md:items-center md:flex-col">
+          <div class="relative flex items-center">
+            <div class="flex items-center justify-center w-14 h-14 md:w-16 md:h-16 rounded-full bg-white border-4 border-yellow-500 shadow z-10">
+              <span class="text-yellow-600 font-extrabold text-lg">3</span>
+            </div>
+            <div class="md:hidden ml-4">
+              <div class="text-sm font-semibold text-blue-900">Quality Workmanship</div>
+            </div>
+          </div>
+
+          <div class="mt-4 md:mt-6 md:text-center md:px-4">
+            <h3 class="text-lg font-semibold text-blue-900">Quality Workmanship</h3>
+            <p class="text-gray-600 mt-2 text-sm">
+              Certified installers, premium materials, and strict on-site quality & safety checks.
+            </p>
+          </div>
+        </li>
+
+        <!-- Step 4 -->
+        <li class="flex items-start md:items-center md:flex-col">
+          <div class="relative flex items-center">
+            <div class="flex items-center justify-center w-14 h-14 md:w-16 md:h-16 rounded-full bg-white border-4 border-yellow-500 shadow z-10">
+              <span class="text-yellow-600 font-extrabold text-lg">4</span>
+            </div>
+            <div class="md:hidden ml-4">
+              <div class="text-sm font-semibold text-blue-900">Post-Service Care</div>
+            </div>
+          </div>
+
+          <div class="mt-4 md:mt-6 md:text-center md:px-4">
+            <h3 class="text-lg font-semibold text-blue-900">Post-Service Care</h3>
+            <p class="text-gray-600 mt-2 text-sm">
+              Full cleanup, follow-up inspections, warranty support and easy access to our team.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#get-quote" class="px-6 py-3 bg-yellow-600 text-white rounded-full font-semibold shadow hover:bg-yellow-700">Get a Free Quote</a>
+      <a href="#contact" class="px-6 py-3 border border-gray-200 rounded-full text-gray-700 hover:text-blue-900">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-blue-950 text-white pt-16 pb-8">
+  <div class="container mx-auto px-6 lg:px-20 grid md:grid-cols-4 gap-12">
+
+    <!-- About -->
+    <div>
+      <h3 class="text-2xl font-bold mb-2">About</h3>
+      <p class="text-white text-sm leading-relaxed">
+       <img src="/images/logo3.png" alt="">
+      </p>
+    </div>
+
+    <!-- Contact Us -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+      <ul class="space-y-3 text-white text-sm">
+        <li><span class="font-semibold">Company:</span> Constructo Pvt. Ltd.</li>
+        <li><span class="font-semibold">Address:</span> 123 Main Street, Amritsar, Punjab, India</li>
+        <li><span class="font-semibold">Email:</span> <a href="mailto:info@constructo.com" class="hover:text-white transition">info@constructo.com</a></li>
+        <li><span class="font-semibold">Phone:</span> <a href="tel:+911234567890" class="hover:text-white transition">+91 12345 67890</a></li>
+      </ul>
+    </div>
+
+    <!-- Our Services -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">Our Services</h3>
+      <ul class="space-y-3 text-white text-sm">
+        <li>Roofing</li>
+        <li>Windowing</li>
+        <li>Guttering</li>
+        <li>Siding</li>
+      </ul>
+    </div>
+
+    <!-- Map -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">Location</h3>
+      <div class="w-full h-[200px] rounded-lg overflow-hidden shadow-lg">
+        <iframe 
+          class="w-full h-full border-0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.374174850394!2d74.87226481513567!3d31.634308981331933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39196474d2c8a5e9%3A0x9c8a2ef7ad5d1a6!2sAmritsar%2C%20Punjab!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-yellow-900 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between text-sm text-white px-6 lg:px-20">
+    <p>© 2025 Quad Cities Roofing Expert by <span class="text-black underline"><a href="https://www.theseocrunch.com/">The SEO Crunch</a></span></p>
+    <div class="flex space-x-4 mt-4 md:mt-0">
+      <a href="#" class="hover:text-white transition">Privacy Policy</a>
+      <span>|</span>
+      <a href="#" class="hover:text-white transition">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+<!-- End Footer -->
+
+
+</body>
+</html>

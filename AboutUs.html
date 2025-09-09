@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <!-- Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+  
+<!-- Header -->
+<header class="text-gray-900 bg-white body-font">
+  <!-- Contact Bar -->
+  <div class="bg-yellow-600 flex flex-col sm:flex-row items-center justify-center sm:justify-start px-4 md:px-10 py-2 text-sm md:text-base text-white">
+    <a class="flex items-center mb-1 sm:mb-0" href="mailto:help@lorem.com">
+      <span class="mr-2 mt-1.5">
+        <!-- Email Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 512 512" fill="currentColor">
+          <path d="M467 76H45C20 76 0 96 0 121v270c0 25 20 45 45 45h422c25 0 45-20 45-45V121c0-25-20-45-45-45zM256 277 51 106h410z"/>
+        </svg>
+      </span>
+      help@lorem.com
+    </a>
+    <a class="flex items-center sm:ml-8" href="tel:+5555555">
+      <span class="mr-1 mt-1.5">
+        <!-- Phone Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 384 384" fill="currentColor">
+          <path d="M353 252c-23 0-46-3-68-10-11-4-24 0-31 7l-43 32c-50-27-81-58-107-107l32-42c8-8 11-20 7-31-7-22-11-45-11-69C132 14 118 0 101 0H31C14 0 0 14 0 31 0 226 158 384 353 384c17 0 31-14 31-31v-70c0-17-14-31-31-31z"/>
+        </svg>
+      </span>
+      +(555)-5555
+    </a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center w-[90%] mx-auto relative py-3">
+    <!-- Logo -->
+    <button class="flex items-center space-x-2">
+      <div class="flex-shrink-0">
+        <img src="images/construction.png" alt="Construction Logo" class="h-14 w-20 object-cover">
+      </div>
+      
+    </button>
+
+    <!-- Desktop Nav -->
+    <ul class="hidden xl:flex items-center gap-[3vw] font-bold text-gray-900">
+      <li><a class="hover:border-b-2 hover:border-yellow-600" href="index.html">Home</a></li>
+
+      <!-- Services Dropdown -->
+      <li class="relative group">
+        <a href="#" class="hover:border-b-2 hover:border-yellow-600 flex items-center gap-1">
+          Our Services
+          <svg class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180"
+               fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+        <!-- Dropdown Menu -->
+        <ul class="absolute left-0 mt-2 hidden group-hover:block bg-gray-800 text-white w-56 rounded-md shadow-lg z-50">
+          <li><a href="Residential.html" class="block px-4 py-2 hover:bg-yellow-600">Residential Construction</a></li>
+          <li><a href="Commercial.html" class="block px-4 py-2 hover:bg-yellow-600">Commercial Construction</a></li>
+          <li><a href="R&R.html" class="block px-4 py-2 hover:bg-yellow-600">Renovation & Remodeling</a></li>
+          <li><a href="Infrastructure.html" class="block px-4 py-2 hover:bg-yellow-600">Infrastructure Development</a></li>
+          <li><a href="Interior & Exterior.html" class="block px-4 py-2 hover:bg-yellow-600">Interior & Exterior Designing</a></li>
+        </ul>
+      </li>
+
+      <li><a class="hover:border-b-2 hover:border-yellow-600" href="AboutUs.html">About Us</a></li>
+      <li><a class="hover:border-b-2 hover:border-yellow-600" href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <!-- Mobile Hamburger -->
+    <label for="nav-toggle" class="xl:hidden text-3xl text-yellow-600 cursor-pointer">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+  </nav>
+
+  <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="nav-toggle" class="peer hidden">
+
+  <!-- Mobile Sidebar -->
+  <div
+    class="fixed top-0 right-0 w-[70%] h-full bg-white shadow-lg p-6 flex flex-col gap-6 font-bold transform translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-50">
+    
+    <!-- Close Button -->
+    <label for="nav-toggle" class="text-3xl text-yellow-600 self-end cursor-pointer">
+      <i class="fa-solid fa-xmark"></i>
+    </label>
+
+    <!-- Mobile Links -->
+    <ul class="flex flex-col gap-6 mt-6 text-gray-900">
+      <li><a class="hover:text-yellow-600" href="index.html">Home</a></li>
+      <li><a class="hover:text-yellow-600" href="Residential.html">Residential Construction</a></li>
+      <li><a class="hover:text-yellow-600" href="Commercial.html">Commercial Construction</a></li>
+      <li><a class="hover:text-yellow-600" href="R&R.html">Renovation & Remodeling</a></li>
+      <li><a class="hover:text-yellow-600" href="Infrastructure.html">Infrastructure Development</a></li>
+      <li><a class="hover:text-yellow-600" href="Interior & Exterior.html">Interior & Exterior Designing</a></li>
+      <li><a class="hover:text-yellow-600" href="AboutUs.html">About Us</a></li>
+      <li><a class="hover:text-yellow-600" href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+<!-- header End -->
+
+<!-- About Page Hero Section -->
+<section class="relative my-1 text-white body-font z-0 bg-[url('https://www.thesun.co.uk/wp-content/uploads/2022/05/NINTCHDBPICT000728687512-2.jpg?strip=all&quality=100&w=1920&h=1080&crop=1')] bg-center bg-cover bg-no-repeat">
+  <div class="absolute inset-0 -z-10 bg-black/60 backdrop-saturate-125"></div>
+  <div class="container px-6 sm:px-10 md:px-20 2xl:px-50 py-28 mx-auto flex flex-col items-center text-center">
+    
+    <h1 class="font-manrope font-bold text-4xl sm:text-5xl md:text-6xl leading-snug mb-6">
+      About <span class="text-yellow-600">Our Construction Company</span>
+    </h1>
+    
+    <p class="text-lg sm:text-xl md:text-2xl font-medium text-gray-200 max-w-3xl leading-relaxed mb-8">
+      We specialize in providing durable, affordable, and innovative roofing solutions.  
+      With skilled professionals and years of experience, we ensure your roof is built to protect what matters most.
+    </p>
+    
+    <div class="flex flex-wrap justify-center gap-4">
+     <a href="tel:+911234567890" 
+     class="inline-flex text-white bg-yellow-700 border-0 py-3 px-10 focus:outline-none hover:bg-yellow-800 hover:rounded-full rounded-full text-lg shadow-lg transition">
+    Call Us
+  </a> 
+    </div>
+    
+  </div>
+</section>
+<!-- End About Page Hero Section -->
+
+
+<!-- About-us section with right-align image, left-align text above image and cta button -->
+<section class="relative flex flex-col items-center mx-auto lg:flex-row-reverse lg:max-w-5xl lg:mt-12 xl:max-w-6xl">
+    <div class="w-full h-64 lg:w-1/2 lg:h-auto">
+        <img class="h-full w-full object-cover" src="https://oahuroofingco.com/wp-content/uploads/2020/02/1.jpg" alt="Winding mountain road">
+    </div>
+    <div
+        class="max-w-lg bg-white md:max-w-2xl md:z-10 md:shadow-lg md:absolute md:top-0 md:mt-48 lg:w-3/5 lg:left-0 lg:mt-20 lg:ml-20 xl:mt-24 xl:ml-12">
+        <div class="flex flex-col p-12 md:px-16">
+            <h2 class="text-2xl font-extrabold  text-yellow-700 lg:text-4xl">Foundations of Excellence</h2>
+            <p class="mt-4 ">
+                At [Your Company Name], we believe every project is more than just bricks and mortar—it’s about building trust, delivering excellence, and shaping lasting spaces. With years of expertise in residential, commercial, and infrastructure development, we are committed to combining modern innovation
+                 with uncompromising quality. Our team of skilled professionals ensures every detail is handled with precision, from concept to completion. Whether it’s designing elegant interiors, remodeling existing spaces, or constructing large-scale projects, we take pride in turning your vision into reality—on time, within budget, and with a promise of durability and safety.
+            </p>
+            
+            </div>
+        </div>
+    </div>
+  </section>
+<!-- About-us section with right-align image, left-align text above image and cta button -->
+<section class="px-10 py-20 bg-gray-50"> 
+  <div class="max-w-6xl mx-auto">
+    
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-extrabold text-gray-900">
+        About <span class="text-yellow-700">Our Construction Journey</span>
+      </h2>
+      <div class="mt-4 w-24 h-1 bg-yellow-700 mx-auto rounded-full"></div>
+    </div>
+
+    <!-- Content Box -->
+    <div class="grid gap-10 items-start bg-white shadow-xl rounded-2xl p-10 border-l-8 border-yellow-700">
+      
+      <!-- Single Paragraph -->
+      <div class="space-y-6 text-gray-700 text-lg leading-relaxed">
+        <p>
+          Our company has been built on the foundation of trust, quality, and innovation. With years of experience in construction, we have transformed countless ideas into reality, creating spaces that reflect both functionality and elegance. We believe in combining modern techniques with traditional values, ensuring every project is not only structurally sound but also aesthetically pleasing. From residential projects to commercial infrastructure, we strive to bring precision and perfection to every detail, maintaining our reputation as a reliable partner in the industry. What sets us apart is our unwavering commitment to excellence and customer satisfaction. We listen carefully to our clients, understand their needs, and tailor solutions that exceed expectations. Our team of skilled professionals works tirelessly to deliver projects on time and within budget while upholding the highest standards of safety. We continue to evolve with the industry, adopting sustainable practices and modern technologies, ensuring our work not only meets today’s demands but also shapes a better tomorrow.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Call To Action Section -->
+<section class="relative bg-yellow-700 py-20 px-6 sm:px-12 md:px-20 text-white overflow-hidden">
+  <!-- Background overlay pattern -->
+  <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/asfalt-light.png')]"></div>
+
+  <div class="relative z-10 max-w-6xl mx-auto text-center lg:text-left">
+    
+    <!-- Text -->
+    <div class="lg:w-2/3 mx-auto">
+      <h2 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6">
+        Turning <span class="text-yellow-300">Dreams</span> Into Reality
+      </h2>
+      <p class="text-lg sm:text-xl max-w-2xl mx-auto lg:mx-0 mb-8 text-center">
+        Whether it’s a <span class="font-semibold">modern home, a landmark office, or a complete renovation</span>, 
+        we bring craftsmanship, innovation, and trust to every project.  
+        Let’s create spaces that inspire and stand the test of time.
+      </p>
+
+      <!-- CTA Buttons under text -->
+      <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center lg:justify-center">
+        <a href="index.html"
+          class="flex items-center justify-center gap-2 px-8 py-4 text-lg font-bold rounded-full bg-white text-yellow-700 hover:bg-yellow-100 transition shadow-lg">
+          Get a Free Quote
+        </a>
+        <a href="contact.html"
+          class="flex items-center justify-center gap-2 px-8 py-4 text-lg font-bold rounded-full border-2 border-white hover:bg-white hover:text-yellow-700 transition shadow-lg">
+          Contact
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- End CTA Section -->
+
+
+
+
+<!-- About Us Section -->
+<section class="relative w-full flex flex-col lg:flex-row items-center bg-gray-50">
+  <!-- Image Side -->
+  <div class="lg:w-1/2 w-full h-80 lg:h-auto">
+ <img src="https://images.unsplash.com/photo-1590650046871-92c887180603?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+     
+ 
+         alt="Construction site" 
+         class="w-full h-full object-cover">
+  </div>
+
+  <!-- Content Side -->
+  <div class="lg:w-1/2 w-full p-8 sm:p-12 lg:p-16 bg-white shadow-lg lg:-ml-16 z-10 rounded-xl">
+    <p class="text-yellow-700 font-semibold tracking-wide uppercase">About Us</p>
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">
+      Building Trust, Brick by Brick
+    </h2>
+    <p class="mt-4 text-gray-900 leading-relaxed">
+      With over <span class="font-semibold text-yellow-700">20 years of experience</span> in the construction industry, 
+      we specialize in delivering high-quality residential, commercial, and industrial projects.  
+      Our team combines modern techniques with sustainable solutions to create structures that 
+      stand the test of time.  
+      <br><br>
+      From foundation to finishing, we ensure <span class="font-semibold">precision, durability, and innovation</span> 
+      in every project we take on.
+    </p>
+
+    <!-- Key Highlights -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6">
+      <div class="flex items-start gap-3">
+        <svg class="w-6 h-6 text-yellow-700 mt-1" fill="none" stroke="currentColor" stroke-width="2" 
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <p class="text-gray-900">Experienced Engineers & Architects</p>
+      </div>
+      <div class="flex items-start gap-3">
+        <svg class="w-6 h-6 text-yellow-700 mt-1" fill="none" stroke="currentColor" stroke-width="2" 
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <p class="text-gray-900">On-Time Project Delivery</p>
+      </div>
+      <div class="flex items-start gap-3">
+        <svg class="w-6 h-6 text-yellow-700 mt-1" fill="none" stroke="currentColor" stroke-width="2" 
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <p class="text-gray-900">Modern & Sustainable Designs</p>
+      </div>
+      <div class="flex items-start gap-3">
+        <svg class="w-6 h-6 text-yellow-700 mt-1" fill="none" stroke="currentColor" stroke-width="2" 
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <p class="text-gray-900">Affordable & Transparent Pricing</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End About Us Section -->
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-yellow-700 text-white pt-16 pb-8">
+  <div class="container mx-auto px-6 lg:px-20 grid md:grid-cols-4 gap-12">
+
+    <!-- About -->
+    <div>
+        <img src="/images/construction.png" alt="" class="w-30 h-25">
+      <h3 class="text-2xl font-bold mb-2">About </h3>
+      <p class="text-amber-100 text-sm leading-relaxed">
+        We provide reliable and affordable roofing and construction services. 
+        Our mission is to deliver quality, safety, and trust in every project we handle.
+      </p>
+    </div>
+<!-- Contact Us -->
+<div>
+  <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+  <ul class="space-y-3 text-amber-100 text-sm">
+    <li><span class="font-semibold">Company:</span> Constructo Pvt. Ltd.</li>
+    <li><span class="font-semibold">Address:</span> 123 Main Street, Amritsar, Punjab, India</li>
+    <li><span class="font-semibold">Email:</span> <a href="mailto:info@constructo.com" class="hover:text-white transition">info@constructo.com</a></li>
+    <li><span class="font-semibold">Phone:</span> <a href="tel:+911234567890" class="hover:text-white transition">+91 12345 67890</a></li>
+  </ul>
+</div>
+
+   <!-- Our Services -->
+<div>
+  <h3 class="text-xl font-bold mb-4">Our Services</h3>
+  <ul class="space-y-3 text-amber-100 text-sm">
+    
+    <li class="flex items-center space-x-2">
+      <!-- Residential -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 576 512">
+        <path d="M541 229.16L288 18 35 229.16V488a24 24 0 0024 24l152-.3a24 24 0 0024-23.7V368a24 24 0 0124-24h64a24 24 0 0124 24v120a24 24 0 0024 24l152 .3a24 24 0 0024-23.7V229.16z"/>
+      </svg>
+      <span>Residential Construction</span>
+    </li>
+    
+    <li class="flex items-center space-x-2">
+      <!-- Commercial -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 640 512">
+        <path d="M128 148V64h384v84l96 56v260a24 24 0 01-24 24H56a24 24 0 01-24-24V204l96-56z"/>
+      </svg>
+      <span>Commercial Construction</span>
+    </li>
+    
+    <li class="flex items-center space-x-2">
+      <!-- Renovation -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 512 512">
+        <path d="M502.6 233.4l-224-224c-9.4-9.4-24.6-9.4-33.9 0l-224 224c-15.1 15.1-4.4 41 16.9 41H96v192c0 17.7 14.3 32 32 32h96V352h64v146.7h96c17.7 0 32-14.3 32-32V274.5h59.4c21.3 0 32-25.9 16.9-41z"/>
+      </svg>
+      <span>Renovation & Remodeling</span>
+    </li>
+    
+    <li class="flex items-center space-x-2">
+      <!-- Infrastructure -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 640 512">
+        <path d="M128 0h384v64H128zm0 128h384v64H128zm0 128h384v64H128zm0 128h384v64H128z"/>
+      </svg>
+      <span>Infrastructure Development</span>
+    </li>
+    
+    <li class="flex items-center space-x-2">
+      <!-- Interior & Exterior -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 576 512">
+        <path d="M256 0v128H0V0zm64 0v128h256V0zM0 192v320h256V192zm320 0v320h256V192z"/>
+      </svg>
+      <span>Interior & Exterior Designing</span>
+    </li>
+
+  </ul>
+</div>
+
+    <!-- Map -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">Location</h3>
+      <div class="w-full h-[200px] rounded-lg overflow-hidden shadow-lg">
+        <iframe 
+          class="w-full h-full border-0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.374174850394!2d74.87226481513567!3d31.634308981331933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39196474d2c8a5e9%3A0x9c8a2ef7ad5d1a6!2sAmritsar%2C%20Punjab!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+   
+  <div class="border-t border-amber-300  mt-12 pt-6 flex flex-col md:flex-row items-center justify-between text-sm text-white px-6 lg:px-20">
+    <p>© 2024 YOUR WEBSITES. PVT. LTD. All Rights Reserved.</p>
+    <div class="flex space-x-4 mt-4 md:mt-0">
+      <a href="#" class="hover:text-white transition">Privacy Policy</a>
+      <span>|</span>
+      <a href="#" class="hover:text-white transition">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+<!-- End Footer -->
+</body>
+</html>
